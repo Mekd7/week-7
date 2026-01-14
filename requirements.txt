@@ -1,0 +1,15 @@
+﻿pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+chromadb
+transformers
+torch
+gradio
+python-dotenv
+ipykernel
